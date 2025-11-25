@@ -1,0 +1,56 @@
+:root {
+  /* Color Palette - Nano Banana Style (Warm, Cute, Modern) */
+  --primary-color: #FFD700; /* Banana Yellow */
+  --primary-light: #FFF4B0;
+  --secondary-color: #4ECDC4; /* Soft Teal */
+  --accent-color: #FF6B6B; /* Warm Pink */
+  --text-color: #2D3436;
+  --bg-color: #FAFAFA;
+  --card-bg: #FFFFFF;
+  --nav-bg: #FFFFFF;
+  
+  /* Spacing */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+body {
+  margin: 0;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
